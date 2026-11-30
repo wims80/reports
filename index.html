@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EVE Reports</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root {
+  --bg: #f7f8f8; --surface: #fcfcfb; --ink: #0e1214; --ink-2: #4c5459;
+  --muted: #838b8f; --grid: #e1e3e3; --ring: rgba(14, 18, 20, 0.10); --accent: #256abf;
+  --font-display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+  --font-body: "Barlow", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1112; --surface: #181b1c; --ink: #f4f6f6; --ink-2: #c0c6c8;
+    --muted: #899094; --grid: #2a2e30; --ring: rgba(255, 255, 255, 0.10); --accent: #5598e7;
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 15px/1.5 var(--font-body); }
+.page { max-width: 820px; margin: 0 auto; padding: 48px 20px 64px; display: grid; gap: 28px; }
+header { display: grid; gap: 8px; }
+.eyebrow { font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+h1, h2 { font-family: var(--font-display); font-weight: 600; margin: 0; letter-spacing: 0.01em; }
+h1 { font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1.05; }
+.lede { color: var(--ink-2); margin: 0; max-width: 64ch; }
+.cards { display: grid; gap: 14px; }
+a.card {
+  display: grid; gap: 8px; text-decoration: none; color: inherit;
+  background: var(--surface); border: 1px solid var(--ring); border-left: 3px solid var(--accent);
+  border-radius: 10px; padding: 18px 20px; transition: border-color 140ms, transform 140ms;
+}
+a.card:hover { border-color: var(--accent); transform: translateY(-1px); }
+.card-head { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: baseline; justify-content: space-between; }
+.card h2 { font-size: 1.45rem; color: var(--ink); }
+.tag { font-size: 0.76rem; font-weight: 600; color: var(--accent); text-transform: uppercase; letter-spacing: 0.06em; }
+.card p { margin: 0; color: var(--ink-2); font-size: 0.92rem; }
+.meta { font-size: 0.8rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div class="eyebrow">EVE Online · Data Warehouse</div>
+    <h1>EVE Reports</h1>
+    <p class="lede">Self-contained interactive PvP and alliance reports.</p>
+  </header>
+
+  <main class="cards">
+    <a class="card" href="womp_pvp_2026.html">
+      <div class="card-head">
+        <h2>2026 PvP Activity Dossier — WOMP</h2>
+        <span class="tag">Weapons Of Mass Production.</span>
+      </div>
+      <p>Most active PvP corporations, campaign momentum river, 24-hour UTC war clock &amp; timezone heatmap, corporation dossiers &amp; signature hulls, Hall of Fame pilots &amp; Monitor FCs, doctrine ship matrix, trophy kills, rivals, and iconic battles.</p>
+      <div class="meta">2026-01-01 to 2026-11-29 · 34,405 PvP kills · 11.98T ISK destroyed · 63 corporations · 3,636 pilots</div>
+    </a>
+  </main>
+</div>
+</body>
+</html>
